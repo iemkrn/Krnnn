@@ -1,38 +1,59 @@
-# Student Performance Prediction System
+# 🎓 AI-Based Student Performance Prediction System
 
-An AI/ML-based web application that predicts estimated student final marks using
-Linear Regression and presents analytics through a Streamlit interface.
+An AI-powered web application that predicts students' final examination marks using Machine Learning.
 
-## Features
-- Student performance dashboard and charts
-- Student prediction form
-- Prediction history with CSV download
-- Dataset preview and project information page
+## 📌 Project Overview
+This project analyzes student academic data and predicts expected final marks based on study hours, attendance, previous marks, assignment marks, and sleep hours.
 
-## Technology
-Python, Streamlit, Pandas, NumPy, Scikit-learn, Linear Regression, Pickle
+## 🚀 Technologies Used
+- Python
+- Streamlit
+- Pandas
+- NumPy
+- Scikit-learn
+- Machine Learning (Linear Regression)
 
-## Dataset
-The included `student_data.csv` contains 300 simulated records.
-Input features: `study_hours`, `attendance`, `previous_marks`,
-`assignment_marks`, and `sleep_hours`.
-Target: `final_marks`.
+## ✨ Features
+- Student Information
+- Study Hours Analysis
+- Attendance Analysis
+- AI-Based Performance Prediction
+- Prediction History
+- Performance Analytics Dashboard
+- Dataset Preview
 
-## Run locally
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
+## 📊 Dataset
+- 300 simulated student records.
+- Academic and lifestyle-related attributes.
+- Final examination marks.
 
-To regenerate the dataset and train the model:
-```bash
-python create_dataset.py
-python train_model.py
-```
+## 📂 Project Files
+- `app.py` – Main Streamlit application
+- `create_dataset.py` – Dataset generation
+- `train_model.py` – Model training
+- `student_model.pkl` – Trained ML model
+- `student_data.csv` – Student dataset
+- `prediction_history.csv` – Prediction records
+- `requirements.txt` – Required libraries
 
-The trained model is stored in `student_model.pkl`. Keep the application,
-dataset, and model in the same project directory when running locally.
+## ⚙️ Installation & Setup
 
-## Note
-Predicted marks are estimates from a model trained on simulated data, not
-official academic results. Model performance may differ on real-world data.
+1. Clone the repository:
+
+   `git clone https://github.com/iemkrn/Krnnn.git`
+
+2. Install dependencies:
+
+   `pip install -r requirements.txt`
+
+3. Run the application:
+
+   `streamlit run app.py`
+
+## 🎯 Project Objective
+To analyze student academic performance and predict expected final examination marks using Machine Learning.
+
+## 👨‍💻 Author
+**Karan Prajapat**
+
+GitHub: https://github.com/iemkrn
