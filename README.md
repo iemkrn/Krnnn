@@ -2,6 +2,10 @@
 
 An AI-powered web application that predicts students' final examination marks using Machine Learning.
 
+## 🌐 Live Demo
+
+[Click here to use the Student Performance Prediction System](https://iemkrn-krnnn-app-x0petz.streamlit.app/)
+
 ## 📌 Project Overview
 This project analyzes student academic data and predicts expected final marks based on study hours, attendance, previous marks, assignment marks, and sleep hours.
 
